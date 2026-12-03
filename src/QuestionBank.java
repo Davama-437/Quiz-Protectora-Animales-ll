@@ -1,5 +1,3 @@
-import java.lang.reflect.AnnotatedWildcardType;
-
 public class QuestionBank {
 
     private static Question[] preguntas;
@@ -68,8 +66,8 @@ public class QuestionBank {
      Answer respuestaB8 = new Answer('B', "Avisar a una protectora o avisar a las autoridades", true);
      Answer respuestaC8 = new Answer('C', "Dejarlo en cualquier lugar", false);
      Answer[] respuestas8 = {respuestaA8, respuestaB8, respuestaC8};
-     Question preguntas8 = new Question("¿Qué debemos hacer si encontramos un perro abandonado?", "Cuidado de perros", respuestas8);
-     preguntas[7] = preguntas8;
+     Question pregunta8 = new Question("¿Qué debemos hacer si encontramos un perro abandonado?", "Cuidado de perros", respuestas8);
+     preguntas[7] = pregunta8;
 
 //Pregunta 9
      Answer respuestaA9 = new Answer('A', "Un lugar tranquilo y cómodo", true);
@@ -115,7 +113,7 @@ public class QuestionBank {
      Answer respuestaA14 = new Answer('A', "Para controlar su alimentación", false);
      Answer respuestaB14 = new Answer('B', "Para identificarlo y ayudar a localizar a su responsable", true);
      Answer respuestaC14 = new Answer('C', "Para medir su temperatura", false);
-     Answer[] respuestas14 = {respuestaA14, respuestaB14};
+     Answer[] respuestas14 = {respuestaA14, respuestaB14,respuestaC14};
      Question pregunta14 = new Question("¿Para qué sirve el microchip de un perro?", "Cuidado de perros", respuestas14);
      preguntas[13] = pregunta14;
 
@@ -123,7 +121,7 @@ public class QuestionBank {
      Answer respuestaA15 = new Answer('A', "Pasearlo durante las horas de más sol", false);
      Answer respuestaB15 = new Answer('B', "Evitar darle agua", false);
      Answer respuestaC15 = new Answer('C', "Proporcionarle sombra, agua y evitar las horas de más calor", true);
-     Answer[] respuestas15 = {respuestaA15, respuestaB15};
+     Answer[] respuestas15 = {respuestaA15, respuestaB15,respuestaC15};
      Question pregunta15 = new Question("¿Qué debemos hacer durante los días de mucho sol?", "Cuidado de perros", respuestas15);
      preguntas[14] = pregunta15;
 
@@ -585,7 +583,7 @@ public class QuestionBank {
      Answer[] respuestas80 = {respuesta80A, respuesta80B, respuesta80C};
      preguntas[79] = new Question("¿Qué ventaja puede tener adoptar un animal adulto?","Adopción y protectoras",respuestas80);
 
-//Categoria 5 - Tendencia responsable
+//Categoria 5 - Tenencia responsable
      // PREGUNTA 81
      Answer respuesta81A = new Answer('A', "Cuidarla y atender sus necesidades durante toda su vida", true);
      Answer respuesta81B = new Answer('B', "Darle comida solamente cuando lo pida", false);
@@ -833,6 +831,10 @@ public class QuestionBank {
      Answer respuesta100C = new Answer('C', "Dejar que haga siempre lo que quiera", false);
      Answer[] respuestas100 = {respuesta100A, respuesta100B, respuesta100C};
      preguntas[99] = new Question("¿Cuál es la mejor manera de demostrar cariño a nuestra mascota?","Tenencia responsable",respuestas100);
+    }
+
+    public static Question[] getPreguntas(){
+     return preguntas;
     }
 
 }
